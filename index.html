@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Synthexia Travels</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="shared.css">
+  <link rel="stylesheet" href="home.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand cookie-regular" href="index.html">Synthexia</a>
+  <nav class="site-nav" aria-label="Main navigation">
+    <a href="index.html" class="active-link">Home</a>
+    <a href="about.html" class="">About</a>
+    <a href="services.html" class="">Services</a>
+    <a href="destinations.html" class="">Destinations</a>
+    <a href="contact.html" class="">Contact</a>
+  </nav>
+  <a class="btn header-cta" href="services.html">Explore</a>
+  <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+</header>
+<main>
+
+<section class="hero">
+  <h1>Travel Further,<br>Together</h1>
+  <p>Book your bus tickets easily and comfortably with Synthexia. Safe rides, better journeys.</p>
+  <form class="search-section" action="services.html">
+    <div class="search-field"><i class="fa-solid fa-bus"></i><div><label for="from">From</label><input id="from" name="from" placeholder="Enter departure city" required></div></div>
+    <div class="search-field"><i class="fa-solid fa-bus"></i><div><label for="to">To</label><input id="to" name="to" placeholder="Enter destination" required></div></div>
+    <div class="search-field"><i class="fa-solid fa-calendar-days"></i><div><label for="journey-date">Date of journey</label><input id="journey-date" name="date" type="date" required></div></div>
+    <button class="btn btn-primary" type="submit"><i class="fa-solid fa-magnifying-glass"></i> Search Buses</button>
+  </form>
+</section>
+
+<section class="home-section">
+  <h2>Explore Top Destinations</h2><p class="section-subtitle">Popular routes across North and South India</p>
+  <div class="destination-cards">
+    <a class="destination-card" id="card1" href="destinations.html"><div class="content"><div><h3>North India</h3><p>Hills, heritage and more</p></div><i class="fa-solid fa-circle-arrow-right"></i></div></a>
+    <a class="destination-card" id="card2" href="destinations.html"><div class="content"><div><h3>South India</h3><p>Temples, beaches and culture</p></div><i class="fa-solid fa-circle-arrow-right"></i></div></a>
+  </div>
+</section>
+
+<section class="home-section">
+  <h2>What Travellers Say</h2><p class="section-subtitle">A few words from our customers</p>
+  <div class="testimonial-grid">
+    <article class="card testimonial-card"><p>“Booking my journey was incredibly simple.”</p><div><h4>Priya Sharma</h4><small>Synthexia customer</small></div></article>
+    <article class="card testimonial-card"><p>“An easy way to plan my next trip.”</p><div><h4>Aarav Mehta</h4><small>Synthexia customer</small></div></article>
+    <article class="card testimonial-card"><p>“The booking information was clear and helpful.”</p><div><h4>Ananya Verma</h4><small>Synthexia customer</small></div></article>
+    <article class="card testimonial-card"><p>“A simple experience from search to selection.”</p><div><h4>Rohan Malhotra</h4><small>Synthexia customer</small></div></article>
+  </div>
+</section>
+
+<section class="home-section">
+  <h2>Frequently Asked Questions</h2><p class="section-subtitle">Quick answers to common queries</p>
+  <div class="faq-list">
+    <div><button class="faq-question" aria-expanded="false">How can I book bus tickets?<i class="fa-solid fa-angle-down"></i></button><div class="faq-answer">Search for a route, choose a suitable service and follow the booking steps shown on the website.</div></div>
+    <div><button class="faq-question" aria-expanded="false">Can I choose my preferred seat?<i class="fa-solid fa-angle-down"></i></button><div class="faq-answer">Seat selection can be made from the available seat layout, where that feature is supported.</div></div>
+    <div><button class="faq-question" aria-expanded="false">How will I receive booking confirmation?<i class="fa-solid fa-angle-down"></i></button><div class="faq-answer">Your booking confirmation should include the trip details and a booking reference.</div></div>
+    <div><button class="faq-question" aria-expanded="false">How can I contact customer support?<i class="fa-solid fa-angle-down"></i></button><div class="faq-answer">Use the Contact page to send an enquiry to the Synthexia team.</div></div>
+  </div>
+</section>
+
+</main>
+
+<img src="footer-img-final.png" alt="" class="footer-img">
+<footer class="site-footer">
+  <div class="footer-column">
+    <h2 class="footer-brand cookie-regular">Synthexia</h2>
+    <p class="muted">Travel smarter. Journey further. Book your bus tickets with Synthexia.</p>
+    <div class="social-links">
+      <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+      <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+      <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+    </div>
+  </div>
+  <div class="footer-column"><h3>Quick Links</h3><a href="index.html">Home</a><a href="destinations.html">Destinations</a><a href="about.html">About us</a><a href="services.html">Services</a><a href="contact.html">Contact us</a></div>
+  <div class="footer-column"><h3>Our Services</h3><a href="services.html">Bus booking</a><a href="services.html">Seat selection</a><a href="services.html">Journey details</a><a href="services.html">Booking support</a></div>
+  <div class="footer-column"><h3>Popular Places</h3><a href="destinations.html">Delhi</a><a href="destinations.html">Manali</a><a href="destinations.html">Goa</a><a href="destinations.html">Bengaluru</a><a href="destinations.html">Jaipur</a></div>
+  <div class="footer-column">
+    <h3>Stay Updated</h3><p class="muted">Get travel updates and announcements.</p>
+    <form class="newsletter-form"><input type="email" placeholder="Enter your email" aria-label="Email address" required><button type="submit">Join</button></form>
+    <img src="footer-bus.png" alt="Illustration of a bus">
+  </div>
+</footer>
+<div class="footer-bottom">© 2026 Synthexia Travels. All rights reserved.</div>
+
+<script src="common.js"></script>
+</body>
+</html>

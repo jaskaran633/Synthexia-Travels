@@ -1,0 +1,70 @@
+.hero {
+  min-height: 430px;
+  background: linear-gradient(90deg, rgba(0,0,0,.72), rgba(0,0,0,.18)),
+    url("beach-photo_final.png") center/cover no-repeat;
+  color: #fff; padding: 55px 40px;
+  display: flex; flex-direction: column; justify-content: center; gap: 10px;
+}
+.hero h1 { font-size: clamp(2.5rem, 5vw, 3.5rem); line-height: 1.08; }
+.hero > p { max-width: 430px; color: rgba(255,255,255,.92); }
+.search-section {
+  width: min(100%, 1050px); margin: 28px auto 0; padding: 15px;
+  background: #fff; color: var(--text); border-radius: 20px;
+  display: grid; grid-template-columns: repeat(3, minmax(0,1fr)) auto; gap: 10px;
+  box-shadow: 0 8px 25px rgba(0,0,0,.16);
+}
+.search-field {
+  min-height: 76px; border: 1px solid var(--border); border-radius: 11px;
+  display: flex; align-items: center; gap: 14px; padding: 12px 16px;
+}
+.search-field > i { color: var(--blue); font-size: 1.25rem; }
+.search-field label { display: block; color: var(--muted); font-size: .85rem; }
+.search-field input { width: 100%; border: 0; outline: 0; color: var(--navy); font-weight: 600; background: transparent; }
+.search-section .btn { align-self: center; white-space: nowrap; }
+.home-section { padding: 60px 40px 0; }
+.home-section h2 { color: var(--navy); font-size: clamp(1.8rem, 3vw, 2.2rem); }
+.home-section .section-subtitle { color: var(--muted); }
+.destination-cards { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 18px; margin-top: 24px; }
+.destination-card {
+  min-height: 350px; border-radius: 14px; overflow: hidden; display: flex; align-items: end;
+  color: #fff; text-decoration: none;
+  background-position: center; background-size: cover;
+  transition: transform .25s ease;
+}
+.destination-card:hover { transform: translateY(-4px); }
+.destination-card .content { width: 100%; padding: 22px; display: flex; align-items: center; justify-content: space-between; background: linear-gradient(transparent, rgba(0,0,0,.72)); }
+.destination-card h3 { color: #fff; font-size: 1.45rem; }
+.destination-card p { color: rgba(255,255,255,.9); }
+.destination-card i { font-size: 1.8rem; }
+#card1 { background-image: linear-gradient(to bottom, rgba(0,0,0,.08), rgba(0,0,0,.25)), url("north_india.jpeg"); }
+#card2 { background-image: linear-gradient(to bottom, rgba(0,0,0,.08), rgba(0,0,0,.25)), url("south_india.jpeg"); }
+.testimonial-grid { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 16px; margin-top: 26px; }
+.testimonial-card { min-height: 155px; padding: 20px; display: flex; flex-direction: column; justify-content: space-between; }
+.testimonial-card:hover { transform: translateY(-5px); }
+.testimonial-card h4 { color: var(--navy); margin-top: 12px; }
+.testimonial-card small { color: var(--muted); }
+.faq-list { display: grid; gap: 12px; margin-top: 25px; max-width: 950px; }
+.faq-question {
+  width: 100%; display: flex; align-items: center; justify-content: space-between;
+  gap: 15px; padding: 20px 24px; border: 0; border-radius: 12px;
+  background: #fff; box-shadow: 0 2px 9px rgba(0,0,0,.08);
+  color: var(--navy); text-align: left; cursor: pointer; font-weight: 600;
+}
+.faq-question[aria-expanded="true"] { background: var(--blue-soft); color: var(--blue); border-radius: 12px 12px 0 0; }
+.faq-answer { display: none; padding: 17px 24px; border-radius: 0 0 12px 12px; box-shadow: 0 2px 9px rgba(0,0,0,.08); color: var(--muted); }
+.faq-answer.open { display: block; }
+.footer-img { width: 100%; margin-top: 55px; -webkit-mask-image: linear-gradient(to bottom, black 60%, transparent 100%); mask-image: linear-gradient(to bottom, black 60%, transparent 100%); }
+@media (max-width: 900px) {
+  .search-section { grid-template-columns: repeat(2, minmax(0,1fr)); }
+  .search-section .btn { grid-column: 1 / -1; }
+  .testimonial-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
+}
+@media (max-width: 720px) {
+  .hero { padding: 45px 20px; min-height: 500px; }
+  .search-section { grid-template-columns: 1fr; padding: 12px; }
+  .search-section .btn { grid-column: auto; width: 100%; }
+  .home-section { padding: 45px 18px 0; }
+  .destination-cards, .testimonial-grid { grid-template-columns: 1fr; }
+  .destination-card { min-height: 270px; }
+  .footer-img { margin-top: 40px; }
+}
